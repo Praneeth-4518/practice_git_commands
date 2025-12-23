@@ -1,0 +1,16 @@
+
+.box{
+    border: 1px solid goldenrod;
+    border-radius: 1rem;
+    padding: 100px;
+    text-align: center;
+    color: aliceblue;
+    background-color:rgb(43, 44, 49) ;
+}
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
